@@ -1,0 +1,32 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+  color:#fff
+
+}
+html,
+body{
+  height: 100%;
+  width:100%
+
+}
+body{
+  background-color: black;
+}
+.detail-container {
+  width: 60%;
+  margin: 50px auto;
+  border: 1px solid #ddd;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.detail-container h2 {
+  margin-bottom: 20px;
+}
+
+.detail-container p {
+  margin: 10px 0;
+}
